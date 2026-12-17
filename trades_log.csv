@@ -561,3 +561,5 @@ time,event,detail
 2026-12-16T22:57:02.918402+00:00,cash,no validated edge or halted (px 43909.50)
 2026-12-17T03:03:41.297475+00:00,cash,no validated edge or halted (px 44715.00)
 2026-12-17T09:46:19.963660+00:00,cash,no validated edge or halted (px 44939.80)
+2026-12-17T16:15:56.758149+00:00,relearn,no edge (oos=-0.7%) -> CASH
+2026-12-17T16:15:56.758226+00:00,cash,no validated edge or halted (px 45502.20)
