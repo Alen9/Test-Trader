@@ -605,3 +605,4 @@ time,event,detail
 2026-12-25T20:35:00.186839+00:00,cash,no validated edge or halted (px 49248.30)
 2026-12-26T00:35:33.828886+00:00,relearn,no edge (oos=-0.1%) -> CASH
 2026-12-26T00:35:33.828954+00:00,cash,no validated edge or halted (px 49904.60)
+2026-12-26T06:41:25.417869+00:00,cash,no validated edge or halted (px 48958.00)
